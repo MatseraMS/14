@@ -1,0 +1,91 @@
+# Изображения
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.webp
+
+# Модели и веса
+*.pth
+*.pt
+*.pkl
+*.h5
+*.ckpt
+*.weights
+
+# Данные
+*.csv
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Kaggle
+kaggle.json
+
+# Временные файлы
+*.tmp
+*.temp
+.cache/
+
+# Результаты обучения
+runs/
+checkpoints/
+outputs/
+
+# Submission файлы (можно раскомментировать, если не хотите коммитить)
+# improved_cnn_submission.csv
+# simple_cnn_baseline.csv
+
